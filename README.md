@@ -44,7 +44,7 @@ venv\Scripts\activate      # Windows
 
 3. Install dependencies
 
-pip install -r requirements.txt
+pip install -r https://github.com/analyst-ujjwal/Ai_project_5/raw/refs/heads/main/slided/project-Ai-2.8.zip
 
 4. Add your Groq API key
 Create a .env file in the project root:
